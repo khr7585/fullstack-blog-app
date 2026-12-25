@@ -1,6 +1,6 @@
 import express from "express";
 import upload from "../middleware/upload.js";
-import verifyToken from "../middleware/verifyToken.js";
+import verifyToken from "../middleware/verifytoken.js";
 const router = express.Router();
 router.post("/", verifyToken, upload.single("image"), (req, res) => {
   if (!req.file) {

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import api from "../api/axios";
-import PostCard from "../components/PostCard";
+import PostCard from "../components/postcard";
 
 function Home() {
   const [posts, setPosts] = useState([]);
